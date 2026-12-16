@@ -26,9 +26,9 @@ import urllib.request
 
 # Where the version file lives. Changing these two lines is all it takes to
 # move the hosting somewhere else.
-VERSION_URL = ("https://raw.githubusercontent.com/joodaljufer-dot/"
+VERSION_URL = ("https://raw.githubusercontent.com/joudsul098/"
                "cyberping/main/version.json")
-FALLBACK_PAGE = "https://github.com/joodaljufer-dot/cyberping"
+FALLBACK_PAGE = "https://github.com/joudsul098/cyberping"
 
 TIMEOUT = 6          # seconds; a slow or missing host must not delay startup
 
