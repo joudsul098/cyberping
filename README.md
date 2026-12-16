@@ -6,6 +6,12 @@
 
 Every setting explained · Every change reversible · English and Arabic
 
+[![Download CyberPing.exe](https://img.shields.io/badge/Download-CyberPing.exe-2ea44f?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/joudsul098/cyberping/releases/latest/download/CyberPing.exe)
+
+Windows 10 / 11 · 31 MB · no installer
+
+<sub>تحميل البرنامج · ويندوز ١٠ و١١ · بدون تنصيب</sub>
+
 <img src="docs/screenshot-network.png" width="820" alt="CyberPing">
 
 </div>
@@ -26,7 +32,7 @@ the machine.
 
 ### Download
 
-Take `CyberPing.exe` from [releases](../../releases) and run it. No installer.
+[Download `CyberPing.exe`](https://github.com/joudsul098/cyberping/releases/latest/download/CyberPing.exe) and run it. No installer.
 Windows shows a SmartScreen warning because the file is unsigned: **More info →
 Run anyway**. It needs administrator rights to change system settings.
 
@@ -95,7 +101,7 @@ Windows, Python 3.10+. MIT licensed.
 
 ### التحميل
 
-حمّل `CyberPing.exe` من [صفحة الإصدارات](../../releases). ما يحتاج تنصيب.
+[حمّل `CyberPing.exe`](https://github.com/joudsul098/cyberping/releases/latest/download/CyberPing.exe) وشغّله. ما يحتاج تنصيب.
 ويندوز يعرض تحذير SmartScreen لأن الملف غير موقّع. اضغط More info ثم Run anyway.
 ويطلب صلاحيات المدير لأنه يغيّر إعدادات النظام.
 
