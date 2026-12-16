@@ -1,0 +1,31 @@
+# PyInstaller version resource. Gives the .exe a real name, company and
+# version in Windows' file properties. An .exe with no version block looks
+# like malware to SmartScreen and to the person downloading it.
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(1, 1, 0, 0),
+    prodvers=(1, 1, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo(
+      [
+      StringTable(
+        '040904B0',
+        [StringStruct('CompanyName', 'CyberPing'),
+         StringStruct('FileDescription', 'CyberPing - latency optimizer and connection monitor'),
+         StringStruct('FileVersion', '1.1.0.0'),
+         StringStruct('InternalName', 'CyberPing'),
+         StringStruct('LegalCopyright', 'Free to use and share.'),
+         StringStruct('OriginalFilename', 'CyberPing.exe'),
+         StringStruct('ProductName', 'CyberPing'),
+         StringStruct('ProductVersion', '1.1.0.0')])
+      ]),
+    VarFileInfo([VarStruct('Translation', [1033, 1200])])
+  ]
+)

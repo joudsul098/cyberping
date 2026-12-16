@@ -1,0 +1,12 @@
+# build output
+build/
+dist/
+share/
+*.spec.bak
+
+# python
+__pycache__/
+*.py[cod]
+
+# local reports
+state_report.txt
